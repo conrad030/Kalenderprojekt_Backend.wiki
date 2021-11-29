@@ -1,0 +1,1 @@
+[Endpunkte](https://docs.google.com/document/d/1QCgKePDpRg-WC6CotyK7044kJs5bh1rr46nHC0mxvoQ/edit?usp=sharing "Endpoints")
