@@ -1,1 +1,0 @@
-[Berechtigungen](https://docs.google.com/document/d/1MDqmLDwSdXSvDcPyzAe9z-N78V3VXHLdx27gZvmTV78/edit?usp=sharing "Berechtigungen")
