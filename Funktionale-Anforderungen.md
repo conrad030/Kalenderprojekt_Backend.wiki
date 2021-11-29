@@ -1,0 +1,1 @@
+[Funktionale Anforderungen](https://docs.google.com/document/d/1iKSVZVjNLVJs0qGfPJlCkOEVLZxYDeAybE4pVOHPLf0/edit?usp=sharing "Funktionale Anforderungen")
