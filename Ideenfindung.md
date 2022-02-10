@@ -1,0 +1,1 @@
+[Ideenfindung](https://docs.google.com/document/d/1NKLNOuNOSjwxrWzl7exOMs0Y_tF3xCjE1uZmCSBgpyw/edit?usp=sharing "Ideen")
