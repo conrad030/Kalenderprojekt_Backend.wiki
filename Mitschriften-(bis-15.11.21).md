@@ -1,0 +1,1 @@
+[Mitschriften](https://docs.google.com/document/d/1r9GBmMKEC6aPK52pg9XDaUNJc-agehpx76EbjRMd4_U/edit?usp=sharing "Mitschriften")
